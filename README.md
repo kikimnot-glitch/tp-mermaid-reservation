@@ -34,7 +34,7 @@ Les règles métier de référence sont les règles R01 à R10 du sujet de TP (B
 
 Outil et version : aperçu Markdown de VS Code, version 1.151.0, vérifié le 16/12/2026.
 
-Plateforme cible et date de vérification : à compléter après vérification réelle.
+Plateforme cible : GitHub, rendu des diagrammes vérifié le 16/12/2026.
 
 ## État du travail
 
