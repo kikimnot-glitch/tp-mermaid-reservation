@@ -47,7 +47,7 @@ classDiagram
 Choix de modélisation :
 
 - `StatutReservation` vaut `EN_ATTENTE`, `CONFIRMEE`, `REFUSEE`, `ANNULEE`, `EXPIREE` ou `TERMINEE`.
-- `ResultatPaiement` vaut `ACCEPTE` ou `REFUSE`.
+- `ResultatPaiement` vaut `ACCEPTE` ou `REFUSE`. Tant que le prestataire n’a pas répondu, `resultat` n’est pas renseigné et la réservation reste `EN_ATTENTE`.
 - Les attributs sont privés (`-`) et les méthodes publiques (`+`) : le statut ne change que par les cinq méthodes, qui peuvent ainsi vérifier leurs préconditions.
 - `dateCreation` sert à savoir si les 15 minutes de R07 sont écoulées.
 - Les montants sont des entiers en centimes d’euro, ce qui évite les erreurs d’arrondi.
